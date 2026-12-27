@@ -6,7 +6,7 @@
     "phase": "idle",
     "startedAt": 0,
     "finishedAt": 0,
-    "updatedAt": 1798362000000
+    "updatedAt": 1798362500000
   },
   "members": [
     { "id": "L0", "name": "组长", "role": "组长 · 拆派汇总", "emoji": "🧭", "color": "#f59e0b", "status": "idle", "startedAt": 0, "endedAt": 0, "task": "", "note": "" },
