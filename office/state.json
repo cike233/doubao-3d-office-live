@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "title": "豆包多智能体团队 · 3D 小办公室",
+  "session": {
+    "task": "",
+    "phase": "idle",
+    "startedAt": 0,
+    "finishedAt": 0,
+    "updatedAt": 1798361798067
+  },
+  "members": [
+    { "id": "L0", "name": "组长", "role": "组长 · 拆派汇总", "emoji": "🧭", "color": "#f59e0b", "status": "idle", "startedAt": 0, "endedAt": 0, "task": "", "note": "" },
+    { "id": "A1", "name": "组员 A1", "role": "组员 · 等待派活", "emoji": "🔍", "color": "#0ea5e9", "status": "idle", "startedAt": 0, "endedAt": 0, "task": "", "note": "" },
+    { "id": "B1", "name": "组员 B1", "role": "组员 · 等待派活", "emoji": "🌐", "color": "#8b5cf6", "status": "idle", "startedAt": 0, "endedAt": 0, "task": "", "note": "" },
+    { "id": "C1", "name": "组员 C1", "role": "组员 · 等待派活", "emoji": "🧩", "color": "#10b981", "status": "idle", "startedAt": 0, "endedAt": 0, "task": "", "note": "" }
+  ],
+  "events": []
+}
